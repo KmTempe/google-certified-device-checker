@@ -3,7 +3,7 @@
 import { useState, useMemo, useEffect, useRef } from "react";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { Pagination } from "@/components/Pagination";
-import { Search, Smartphone, CheckCircle2, AlertCircle, Info, Home as HomeIcon, Github, ExternalLink, X, Database, RefreshCw } from "lucide-react";
+import { Search, Smartphone, CheckCircle2, AlertCircle, Info, Home as HomeIcon, GitFork, ExternalLink, X, Database, RefreshCw } from "lucide-react";
 import pkg from "../../package.json";
 import { cacheManager, DeviceData } from "@/utils/cacheManager";
 
@@ -145,7 +145,7 @@ export default function Home() {
                       className="flex items-center justify-between w-full p-3 rounded-lg bg-muted/50 hover:bg-muted transition-colors group"
                     >
                       <div className="flex items-center gap-3">
-                        <Github className="w-5 h-5 text-foreground" />
+                        <GitFork className="w-5 h-5 text-foreground" />
                         <span className="text-sm font-medium text-foreground">View on GitHub</span>
                       </div>
                       <ExternalLink className="w-4 h-4 text-muted-foreground group-hover:text-primary transition-colors" />
