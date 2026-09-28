@@ -1,8 +1,8 @@
 {
   "source_url": "https://storage.googleapis.com/play_public/supported_devices.csv",
-  "etag": "\"83efdf6695042f3b8dd7047effc5914e\"",
-  "last_modified": "Sun, 27 Sep 2026 12:05:19 GMT",
-  "sha256": "8ba1af6b03e982918db33028a48d8697825ce74e629a3bca9df07c5baee97584",
-  "fetched_at": "2026-09-27T13:33:02.920Z",
-  "size_bytes": 2392940
+  "etag": "\"bd7bbd8c35ccf347ed9e3e61cf6c525e\"",
+  "last_modified": "Mon, 28 Sep 2026 12:05:33 GMT",
+  "sha256": "3b1484cca67fec18b80d361c510c302c29e63c6ccfd5376f9c09ecbc55f44427",
+  "fetched_at": "2026-09-28T16:29:20.971Z",
+  "size_bytes": 2393718
 }
